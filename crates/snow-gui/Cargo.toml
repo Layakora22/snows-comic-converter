@@ -1,0 +1,15 @@
+[package]
+name = "snow-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "snows-comic-converter"
+path = "src/main.rs"
+
+[dependencies]
+kcc-core = { path = "../kcc-core" }
+eframe = "0.29"
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png"] }

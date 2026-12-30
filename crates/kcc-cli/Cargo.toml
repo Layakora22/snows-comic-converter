@@ -1,0 +1,13 @@
+[package]
+name = "kcc-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kcc-rs"
+path = "src/main.rs"
+
+[dependencies]
+kcc-core = { path = "../kcc-core" }
+clap = { version = "4.5", features = ["derive"] }
